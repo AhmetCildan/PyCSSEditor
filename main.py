@@ -3,14 +3,31 @@ from pathlib import Path
 import sys
 import random
 import shutil
+import platform
+import subprocess
+import webbrowser
 from PyQt5.QtCore import QFile
 from PyQt5.QtGui import QColor
 from PyQt5.QtWidgets import QApplication, QMainWindow
 from PyQt5.QtGui import QTextCursor
 from PyQt5.uic import loadUi
 
-def explorer_start():
-    os.system("explorer.exe")
+def explorer_start(path=None):
+    """Open file explorer cross-platform."""
+    if path is None:
+        path = os.getcwd()
+
+    system = platform.system()
+    try:
+        if system == "Windows":
+            os.startfile(path)
+        elif system == "Darwin":  # macOS
+            subprocess.run(["open", path])
+        else:  # Linux and other Unix-like
+            subprocess.run(["xdg-open", path])
+    except:
+        # Fallback: open current directory
+        webbrowser.open("file://" + path)
 
 class MyWidget(QMainWindow):
     def __init__(self):

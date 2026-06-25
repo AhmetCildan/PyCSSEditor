@@ -1,2 +1,2 @@
 import os
-os.system('pyinstaller --add-data "form.ui;." main.pyw --icon=icon.ico')
+os.system('pyinstaller --add-data "form.ui;." main.py --icon=icon.ico')

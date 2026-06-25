@@ -23,12 +23,25 @@ This PyQt5 application provides a user-friendly interface for managing and manip
 
 ```bash
 git clone https://github.com/Woff3037/PyCSSEditor.git
+cd PyCSSEditor
 ```
 
 2. **Install dependencies:**
 
+Install the appropriate requirements file for your platform:
+
 ```bash
+# For common dependencies (all platforms)
 pip install -r requirements.txt
+
+# For Windows (includes Windows-specific packages)
+pip install -r requirements-windows.txt
+
+# For Linux
+pip install -r requirements-linux.txt
+
+# For macOS
+pip install -r requirements-macos.txt
 ```
 
 3. **Build the executable:**
@@ -41,14 +54,32 @@ The executable file will be created within the `dist` folder.
 
 **Execution**
 
-To run the application, navigate to the `dist` folder and execute the executable file.
+You can run the application directly or use the built executable:
 
-- On Windows: Double-click the `.exe` file.
+```bash
+# Run directly (cross-platform)
+python main.py
+
+# Or run the built executable from dist/ folder
+```
+
+- On Windows: Double-click the `.exe` file or run it from command line
+- On Linux: Run the executable from terminal
+- On macOS: Run the executable from terminal or double-click the app bundle
 
 **Requirements**
 
-- Python 3.12 or newer (to build the executable)
-- Dependencies listed in `requirements.txt` (to build the executable)
+- Python 3.12 or newer
+- Platform-specific dependencies (see requirements files above)
+
+**Platform Support**
+
+PyCSSEditor is cross-platform and supports:
+- Windows (10+)
+- Linux (most distributions)
+- macOS (10.15+)
+
+**Note for Windows Users:** The application previously used a `.pyw` extension. It has been changed to `.py` for cross-platform compatibility. On Windows, you can still run without a console window by using `pythonw.exe main.py` or building with PyInstaller (which automatically hides the console for GUI applications).
 
 **Contact**
 
