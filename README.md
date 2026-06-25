@@ -1,7 +1,7 @@
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Woff3037/PYCSSEditor/main/icon.ico" alt="PYCSSEditor Icon" width="100" height="100">
-  <h1 align="center">PYCSSEditor</h1>
+  <img src="https://raw.githubusercontent.com/Woff3037/PyCSSEditor/main/icon.ico" alt="PyCSSEditor Icon" width="100" height="100">
+  <h1 align="center">PyCSSEditor</h1>
 </p>
 
 This PyQt5 application provides a user-friendly interface for managing and manipulating CSS stylesheets.
@@ -22,7 +22,7 @@ This PyQt5 application provides a user-friendly interface for managing and manip
 1. **Clone the project:**
 
 ```bash
-git clone https://github.com/Woff3037/PYCSSEditor.git
+git clone https://github.com/Woff3037/PyCSSEditor.git
 ```
 
 2. **Install dependencies:**
@@ -52,4 +52,4 @@ To run the application, navigate to the `dist` folder and execute the executable
 
 **Contact**
 
-Feel free to raise issues or contribute to the project on [GitHub repository](https://github.com/Woff3037/PYCSSEditor).
+Feel free to raise issues or contribute to the project on [GitHub repository](https://github.com/Woff3037/PyCSSEditor).
